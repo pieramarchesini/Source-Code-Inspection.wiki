@@ -26,3 +26,22 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 <tr><th>Pontos de Inclusão</th><td>N/D</td></tr>
 <tr><th>Pontos de Extensão</th><td>N/D</td></tr>
 </table>
+
+<table>
+<tr><th colspan="2">Fluxo Principal<th></tr>
+<tr><th>Ações do Ator</th><th>Ações do Sistema</th></tr>
+<tr><td>1. O Cliente insere uma nota de papel-moeda.</td><td>2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.</td></tr>
+<tr><td></td><td>3. O Sistema valida a nota de papel-moeda inserida.</td></tr>
+<tr><td></td><td>4. O Sistema adiciona o valor ao saldo disponível.</td></tr>
+<tr><td></td><td>5. O Sistema informa que a nota de papel-moeda foi aceita.</td></tr>
+<tr><td></td><td>6. O sistema informa o saldo atual. Caso de Uso é encerrado.</td></tr>
+</table>
+
+<table>
+<tr><th colspan="2">Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.<th></tr>
+<tr><th>Ações do Ator</th><th>Ações do Sistema</th></tr>
+<tr><td></td><td>1. O Sistema devolve a nota de papel-moeda.</td></tr>
+<tr><td></td><td>2. Enquanto o Cliente não retirar a nota de papel-moeda, o Sistema informa que a nota de papel-moeda é inválida.</td></tr>
+<tr><td>3. O Cliente retira a nota de papel-moeda.</td><td></td></tr>
+<tr><td></td><td>4. Volta ao passo 6 do Fluxo Principal.</td></tr>
+</table>
