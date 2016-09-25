@@ -9,4 +9,4 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 </table>
 
 ## 1.2	Diagrama dos Casos de Uso
-<center>[[https://github.com/PieraMarchesini/Source-Code-Inspection/blob/master/ImagensWiki/casoDeUso.png|alt=Caso de Uso]]</center>
+<p align="center">[[https://github.com/PieraMarchesini/Source-Code-Inspection/blob/master/ImagensWiki/casoDeUso.png|alt=Caso de Uso]]</p>
