@@ -10,3 +10,8 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ## 1.2	Diagrama dos Casos de Uso
 <p align="center">[[https://github.com/PieraMarchesini/Source-Code-Inspection/blob/master/ImagensWiki/casoDeUso.png|alt=Caso de Uso]]</p>
+
+## 1.3	Especificação dos Casos de Uso
+
+### 1.3.1 CSU01 – Inserir dinheiro
+
