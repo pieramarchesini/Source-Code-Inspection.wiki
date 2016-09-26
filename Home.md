@@ -80,3 +80,63 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 <tr><td></td><td>1. O Sistema informa que o saldo é insuficiente.</td></tr>
 <tr><td></td><td>2. Volta ao passo 3 do Fluxo Principal.</td></tr>
 </table>
+
+### 1.3.3 CSU03 – Solicitar troco
+<table>
+<tr><th>Identificador</th><td>CSU03</td></tr>
+<tr><th>Nome</th><td>Solicitar troco</td></tr>
+<tr><th>Atores</th><td>Cliente</td></tr>
+<tr><th>Sumário</th><td>O troco é devolvido. Vale ressaltar que o troco também é em nota de papel-moeda.</td></tr>
+<tr><th>Complexidade</th><td>Fácil</td></tr>
+<tr><th>Regras de Negócio</th><td>N/D</td></tr>
+<tr><th>Pré-condições</th><td>N/D</td></tr>
+<tr><th>Pós-condição</th><td>O valor em nota de papel-moeda é devolvido e o saldo disponível é zerado.</td></tr>
+<tr><th>Pontos de Inclusão</th><td>N/D</td></tr>
+<tr><th>Pontos de Extensão</th><td>N/D</td></tr>
+</table>
+
+<table>
+<tr><th colspan="2">Fluxo Principal</th></tr>
+<tr><th>Ações do Ator</th><th>Ações do Sistema</th></tr>
+<tr><td>1. O Cliente solicita devolução do saldo restante como troco.</td><td></td></tr>
+<tr><td></td><td>2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda.</td></tr>
+<tr><td></td><td>3. O Sistema zera o valor do saldo.</td></tr>
+<tr><td></td><td>4. O sistema informa o saldo atual. Caso de Uso é encerrado.</td></tr>
+</table>
+
+## 1.4 Protótipos
+
+### 1.4.1 Tela principal
+<p align="center">[[https://github.com/PieraMarchesini/Source-Code-Inspection/blob/master/ImagensWiki/telaPrincipal.png|alt=Tela Principal]]</p>
+
+# <a name="projOO">Projeto Orientado a Objetos</a>
+
+## 2.1	Diagrama de Classes Principal
+<p align="center">[[https://github.com/PieraMarchesini/Source-Code-Inspection/blob/master/ImagensWiki/diagramaDeClasses.png|alt=Diagrama de Classes]]</p>
+
+## 2.2	Diagrama de Classes de interação
+<p align="center">[[https://github.com/PieraMarchesini/Source-Code-Inspection/blob/master/ImagensWiki/diagramaInteracao.png|alt=Diagrama de Classes de Interação]]</p>
+
+## 2.3	Diagrama de Sequência – Inserir dinheiro
+<p align="center">[[https://github.com/PieraMarchesini/Source-Code-Inspection/blob/master/ImagensWiki/diagramaDeSequenciaInserirDinheiro.png|alt=Diagrama de Sequência Inserir Dinheiro]]</p>
+
+## 2.4	Diagrama de Sequência – Solicitar bilhete
+<p align="center">[[https://github.com/PieraMarchesini/Source-Code-Inspection/blob/master/ImagensWiki/diagramaDeSequenciaSolicitarBilhete.png|alt=Diagrama de Sequência Solicitar Bilhete]]</p>
+
+## 2.5	Diagrama de Sequência – Solicitar troco
+<p align="center">[[https://github.com/PieraMarchesini/Source-Code-Inspection/blob/master/ImagensWiki/diagramaDeSequenciaSolicitarTroco.png|alt=Diagrama de Sequência Solicitar Troco]]</p>
+
+É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
+
+# <a name="inspec">Inspeção</a>
+Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela abaixo) e quanto à severidade (baixa/média/alta).
+
+<table>
+<caption>Tabela 1. Defeitos de requisitos [Shull 1998].</caption>
+<tr><th>Tipos de Defeito</th><th>Descrição</th></tr>
+<tr><td>Omissão</td><td>Deve-se à omissão ou negligência de alguma informação necessária ao desenvolvimento do software.</td></tr>
+<tr><td>Ambiguidade</td><td>Ocorre quando uma determinada informação não é bem definida, permitindo assim uma interpretação subjetiva, que pode levar a múltiplas interpretações.</td></tr>
+<tr><td>Fato incorreto</td><td>Informações dos artefatos do sistema que são contraditórias com o conhecimento que se tem do domínio da aplicação.</td></tr>
+<tr>Inconsistência<td></td><td>Ocorre quando duas ou mais informações são contraditórias entre si.</td></tr>
+<tr>Informação estranha<td></td><td>Informação desnecessária incluída nos requisitos do software que esta sendo desenvolvido</td></tr>
+</table>
