@@ -1,7 +1,11 @@
-# TICKET MACHINE - INSPEÇÃO PROF. CALEBE DE PAULA BIANCHINI
+# Ticket Machine - Inspeção Prof. Calebe de Paula Bianchini
 
+1. [Engenharia de Requisitos](#engReq)
+2. [Projeto Orientado a Objetos](#projOO)
+3. [Inspeção](#inspec)
+4. [Referências](#ref)
 
-# 1	Engenharia de Requisitos
+# <a name="engReq">1	Engenharia de Requisitos</a>
 As estações de trem frequentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta  para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
 
 ## 1.1	Catálogo dos Atores
