@@ -86,7 +86,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 <tr><th>Identificador</th><td>CSU03</td></tr>
 <tr><th>Nome</th><td>Solicitar troco</td></tr>
 <tr><th>Atores</th><td>Cliente</td></tr>
-<tr><th>Sumário</th><td>O troco é devolvido. Vale ressaltar que o troco também é em nota de papel-moeda.</td></tr>
+<tr><th>Sumário</th><td>O troco é devolvido. Vale ressaltar que o troco também é em nota de papel-moeda, caso não tenha o troco em papel moeda, não há como o troco ser devolvido.</td></tr>
 <tr><th>Complexidade</th><td>Fácil</td></tr>
 <tr><th>Regras de Negócio</th><td>N/D</td></tr>
 <tr><th>Pré-condições</th><td>N/D</td></tr>
@@ -98,10 +98,11 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 <table>
 <tr><th colspan="2">Fluxo Principal</th></tr>
 <tr><th>Ações do Ator</th><th>Ações do Sistema</th></tr>
-<tr><td>1. O Cliente solicita devolução do saldo restante como troco.</td><td></td></tr>
-<tr><td></td><td>2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda.</td></tr>
-<tr><td></td><td>3. O Sistema zera o valor do saldo.</td></tr>
-<tr><td></td><td>4. O sistema informa o saldo atual. Caso de Uso é encerrado.</td></tr>
+<tr><td></td><td>1. Caso tenha saldo após o Cliente comprar o bilhete, o Sistema avisa que há troco disponível para ser solicitado</td></tr>
+<tr><td>2. O Cliente solicita devolução do saldo restante como troco.</td><td></td></tr>
+<tr><td></td><td>3. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda, caso não possa ser devolvido em papel-moeda, esta quantia não poderá ser devolvida.</td></tr>
+<tr><td></td><td>4. O Sistema zera o valor do saldo.</td></tr>
+<tr><td></td><td>5. O sistema informa o saldo atual. Caso de Uso é encerrado.</td></tr>
 </table>
 
 ## 1.4 Protótipos
