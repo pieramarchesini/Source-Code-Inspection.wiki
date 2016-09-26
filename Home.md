@@ -1,3 +1,5 @@
+# TICKET MACHINE - INSPEÇÃO PROF. CALEBE DE PAULA BIANCHINI
+
 
 # 1	Engenharia de Requisitos
 As estações de trem frequentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta  para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
@@ -28,7 +30,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 </table>
 
 <table>
-<tr><th colspan="2">Fluxo Principal<th></tr>
+<tr><th colspan="2">Fluxo Principal</th></tr>
 <tr><th>Ações do Ator</th><th>Ações do Sistema</th></tr>
 <tr><td>1. O Cliente insere uma nota de papel-moeda.</td><td>2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.</td></tr>
 <tr><td></td><td>3. O Sistema valida a nota de papel-moeda inserida.</td></tr>
@@ -38,7 +40,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 </table>
 
 <table>
-<tr><th colspan="2">Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.<th></tr>
+<tr><th colspan="2">Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.</th></tr>
 <tr><th>Ações do Ator</th><th>Ações do Sistema</th></tr>
 <tr><td></td><td>1. O Sistema devolve a nota de papel-moeda.</td></tr>
 <tr><td></td><td>2. Enquanto o Cliente não retirar a nota de papel-moeda, o Sistema informa que a nota de papel-moeda é inválida.</td></tr>
